@@ -1,0 +1,16 @@
+# =====================================================
+# Конфигурация подключения к базе данных
+# Раскомментируй нужную БД, другую закомментируй
+# =====================================================
+
+# ----- PostgreSQL (локальная) -----
+db.driver=org.postgresql.Driver
+db.url=jdbc:postgresql://localhost:5432/cafe_db
+db.user=postgres
+db.password=123456
+
+# ----- Red Database (Firebird) - раскомментируй для переключения -----
+# db.driver=org.firebirdsql.jdbc.FBDriver
+# db.url=jdbc:firebirdsql://localhost:3050/C:/cafe_manager.fdb
+# db.user=SYSDBA
+# db.password=masterkey
